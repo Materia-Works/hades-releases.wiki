@@ -81,7 +81,7 @@ With the assistant on, hades decides whether a line you type goes to the shell o
 
 With "Enable Hades sight" on, the last finished command (up to 80 lines of output, 8,000 characters from the end) is automatically pasted into your question for any provider. A command you stopped with ^C or an empty Enter is not pasted. Claude Code and Codex also get tools to read the panes, screen, and selection themselves. For Local and Apple FM, you only get the pasted command.
 
-**Privacy note:** that automatic paste goes to whichever provider you use, and secrets in it are not masked. Masking applies only to what the assistant reads through its own terminal-reading tools. To stop it, turn "Enable Hades sight" off.
+**Privacy note:** that automatic paste goes to whichever provider you use. Recognized secrets in it (tokens, keys, passwords in URLs) are masked first, but masking only catches known shapes. To stop the paste, turn "Enable Hades sight" off.
 
 The assistant is told to read the terminal "before answering" when you mention something you see there.
 
@@ -185,7 +185,7 @@ With "Enable Hades sight" on in Settings, the assistant can read:
 - **Local and Apple FM** get only the last command pasted into your question.
 - **Off or Chat only** — the assistant sees nothing.
 
-Every sight-tool reply is checked for secrets, and recognized ones are masked. A reply that still carries one is refused. The automatic paste of the last command is not masked.
+Every sight-tool reply is checked for secrets, and recognized ones are masked. A reply that still carries one is refused. The automatic paste of the last command, and the Explain, Fix and "Ask about this" actions on a block, are masked the same way.
 
 If you click "Ask about this" on a command block, that block's command, exit code, and output attach to your question regardless of the sight toggle.
 

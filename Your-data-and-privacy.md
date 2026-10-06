@@ -86,7 +86,7 @@ When "Enable Hades sight" is on (default), Hades automatically includes context 
 - The last finished shell command (with output up to 80 lines)
 - For Claude and Codex, tools to read panes, the screen and your selection
 
-This context is pasted into the prompt for any provider. Secrets in the terminal-reading **tools** (Claude/Codex only) are masked, but secrets in the **automatic paste** of the last command are not masked. To avoid this, turn "Enable Hades sight" off in Settings > Assistant.
+This context is pasted into the prompt for any provider. Recognized secrets are masked both in the terminal-reading **tools** (Claude/Codex only) and in the **automatic paste** of the last command. Masking catches known shapes only. To avoid this, turn "Enable Hades sight" off in Settings > Assistant.
 
 ### On-device options
 
@@ -95,7 +95,7 @@ This context is pasted into the prompt for any provider. Secrets in the terminal
 
 ## Plain sight and last command
 
-With "Enable Hades sight" on, the last finished command is pasted into every question you ask the assistant: the command, its exit code and its last 80 lines of output (capped at 8,000 characters). This goes to whichever provider you use, and secrets in that paste are not masked. Masking applies only to what the assistant reads through its own terminal-reading tools. A command you abandoned with ^C or an empty Enter is not included.
+With "Enable Hades sight" on, the last finished command is pasted into every question you ask the assistant: the command, its exit code and its last 80 lines of output (capped at 8,000 characters). This goes to whichever provider you use. Recognized secrets (tokens, API keys, private keys, passwords in URLs) are masked before it is sent. A command you abandoned with ^C or an empty Enter is not included.
 
 "Ask about this" on a command block attaches that block's command, exit code and output to your question whatever the sight setting says.
 

@@ -68,7 +68,7 @@ Each provider has its own fields:
 - **Tiles:** Thumbnails only.
 - **Chips:** Name and small thumbnail side by side.
 
-**Enable Hades sight.** When on, the assistant can read your terminal when it asks. It sees panes, the last command, the screen, and your selection. Every tool read appears as a row in the reply. The last command's output (up to 80 lines) is also pasted into every question, for any provider. Secrets in that output are masked in the assistant's tools, but not in the automatic paste.
+**Enable Hades sight.** When on, the assistant can read your terminal when it asks. It sees panes, the last command, the screen, and your selection. Every tool read appears as a row in the reply. The last command's output (up to 80 lines) is also pasted into every question, for any provider. Recognized secrets in it are masked, both in the assistant's tools and in the automatic paste.
 
 **Keep a local corrections log.** Append hatch usage to `~/.hades/corrections.jsonl`. Never sent anywhere.
 
