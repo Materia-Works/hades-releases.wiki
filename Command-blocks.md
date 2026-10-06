@@ -47,7 +47,7 @@ Special actions:
 
 ## Clearing the terminal
 
-Press ⌘K (or use the menu Shell › "Clear Terminal" or right-click "Clear") to clear the screen, scrollback, and block list in one go. The assistant thread is kept—any replies on screen stop painting but the conversation is not lost.
+Press ⌘K, type `clear` or `reset` at the prompt (or use the menu Shell › "Clear Terminal" or right-click "Clear") to clear the screen, scrollback, and block list in one go. The assistant thread is kept—any replies on screen stop painting but the conversation is not lost. A `clear` with arguments, or inside a longer line, still goes to the shell; `command reset` runs the shell's real `reset` (which also repairs a garbled terminal).
 
 ## Scrolling and following
 
