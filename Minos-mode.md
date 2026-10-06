@@ -10,7 +10,7 @@ Minos breaks a request into slices—a slice is one piece of work—and runs the
 2. In the "Plan mode" section, toggle "Minos mode" on.
 3. Type `/minos` in the input row to start a new planning session.
 
-With the "Minos mode" toggle off, `/minos` is refused.
+With the "Minos mode" toggle off, new panes start plain, and `/minos` still turns Minos mode on in the pane you type it in.
 
 You can also type `/minos <request>` to turn it on and send your request in one step, or `/plan <request>` (an alias for `/minos`).
 

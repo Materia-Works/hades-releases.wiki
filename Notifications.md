@@ -20,7 +20,7 @@ Hades notifies you in these situations:
 
 ## How you see notifications
 
-**Banners.** If Hades is not your active app, you get a macOS notification banner, and the pane gets an in-app attention mark. A command banner is titled "Command finished" and reads like "git status — exit 0, 1m 05s".
+**Banners.** If Hades is not your active app, you get a macOS notification banner, and the pane gets an in-app attention mark. A command banner is titled "Command finished" and reads like "git status — exit 0, 1m 05s". A permission banner is titled with the tab's name and reads like "The assistant wants to use Bash — approve or refuse". A bell banner is titled with the tab's name and reads "A program in this pane rang the bell".
 
 **In-app marks.** If Hades is active but the pane that raised it is in a different tab, you get only the in-app attention mark, with no banner.
 

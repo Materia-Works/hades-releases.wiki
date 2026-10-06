@@ -10,7 +10,7 @@ All settings are saved immediately to `~/.hades/hades.json`.
 | Default shell | Choose which shell (`/bin/zsh`, `/bin/bash`, or `/bin/fish`) to use in new panes. When no shell is chosen, your system shell is used. | Not set (the picker shows zsh) |
 | New tab opens in | New tabs open in the same folder as the current pane, or in your starting directory. | Same directory |
 | Confirm before quit | Show "Quit Hades?" when you press ⌘Q. | On |
-| Check for updates at launch | Silently check once when hades starts. To check for an update yourself, run `/update` or use Hades › "Check for Updates…". | On |
+| Check for updates at launch | Check once when hades starts. If a newer release exists, the focused pane shows a "hades X available" note with an install pill; otherwise nothing appears. To check yourself, run `/update` or use Hades › "Check for Updates…". | On |
 | Syntax-highlight file output | Colour `cat`, `head`, `tail` and `git show` output. | Off |
 | Syntax-highlight the command line | Colour strings, flags and the first word as you type. | On |
 | Diagnostic logging | Write performance diagnostics to `~/Library/Logs/Hades/diagnostics.log`. Also available with `/debug`. | Off |

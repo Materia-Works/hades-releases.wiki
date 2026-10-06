@@ -42,7 +42,7 @@ If the download fails, the status reads "Download failed: <reason>" and a **Retr
 
 ## Update check failed
 
-If the check fails, the note reads "update check failed: <reason>". Run `/update` again to retry. The reason may mention the "model release feed" even though this is an app update check.
+If the check fails, the note reads "update check failed: <reason>". Run `/update` again to retry.
 
 ## View jumped to the bottom
 

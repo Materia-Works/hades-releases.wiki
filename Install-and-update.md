@@ -23,6 +23,8 @@ Type `/update` at the prompt, or use the Hades menu and choose "Check for Update
 - "hades X.Y.Z available" — a newer version is ready. Click the **install** pill.
 - "update check failed: …" — the check did not complete. Run `/update` again to retry.
 
+Hades also checks once by itself when it starts (Settings › General › "Check for updates at launch", on by default). That check stays quiet unless a newer version exists; then the "hades X.Y.Z available" note with its **install** pill appears in the focused pane.
+
 ## What happens during an update
 
 1. Hades downloads the new version and verifies its signature against a key built into the app.

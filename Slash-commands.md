@@ -2,14 +2,16 @@ Slash commands are shortcuts you type at the prompt. Commands starting with `/` 
 
 ## Shell-side commands (always available)
 
-These four commands work at the shell prompt even when the assistant is off.
+These commands work at the shell prompt even when the assistant is off.
 
 | Command | What it does |
 |---|---|
-| `/help` | Lists all available commands in three groups: hades, the active provider (like "claude (12)"), and your aliases. Header: "Commands — type / to complete inline:" |
+| `/help`, `/h` | Lists all available commands in three groups: hades, the active provider (like "claude (12)"), and your aliases. Header: "Commands — type / to complete inline:" |
 | `/alias` | Add, remove, or list shell aliases. `/alias <name> <cmd>` adds; `/alias -r <name>` removes; bare `/alias` lists all. Aliases live in `~/.hades/aliases.conf` and reload live. |
 | `/update` | Check for a new hades release. Prints "Checking for updates…" or "An update check is already in progress." Results show in the focused pane as a note. |
 | `/edit <path>` | Open a file in the Editor window. Prints an error if the file cannot be opened. |
+| `/split`, `/vsplit` | Split the focused pane side by side, like ⌘D. |
+| `/hsplit` | Split the focused pane stacked, like ⌘⇧D. |
 
 ### Alias syntax
 
@@ -31,7 +33,7 @@ These commands need the assistant enabled in Settings › Assistant. With the as
 | `/bg <cmd>` | Run a shell command in the background. See [Background tasks](Background-tasks). |
 | `/bg cancel <n>` | Stop a background task. |
 | `/bg` | List running and finished background tasks. |
-| `/minos [on\|off\|<request>]` | Turn Minos mode on or off, or send a request to the planner. Needs Settings › Assistant › "Plan mode" › "Minos mode" switched on (otherwise `/minos` is refused), and Claude as the pane's provider. See [Minos mode](Minos-mode). |
+| `/minos [on\|off\|<request>]` | Turn Minos mode on or off, or send a request to the planner. Works in any pane; the Settings › Assistant › "Minos mode" switch only decides whether new panes start in Minos mode. Needs Claude as the pane's provider. See [Minos mode](Minos-mode). |
 | `/plan` | Alias of `/minos`. |
 | `/new` | Save the current thread and start a fresh one on this pane. |
 | `/rename [title]` | Set a custom name for this thread, or show the current one. |
@@ -53,7 +55,7 @@ If a provider command shares a name with a hades command, prefix it: `claude:<na
 ## How hades matches commands
 
 - A line starting with `/` is command-shaped only if the first word has no further `/`. The path `/usr/bin/python` stays a shell path.
-- The shell-side commands (`/help`, `/alias`, `/update`, `/edit`) are case-insensitive.
+- The shell-side commands (`/help`, `/alias`, `/update`, `/edit`, the split commands) are case-insensitive.
 - The assistant-side commands are case-sensitive.
 - Built-in commands always win over a same-named alias.
 - While a full-screen program owns the pane, slash lines pass through to it untouched.

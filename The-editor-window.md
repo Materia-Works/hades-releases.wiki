@@ -31,7 +31,7 @@ The window can collapse. Close the last tab, or click the chevron-down button in
 
 - **Tab label** is the file name. Pathless files read "Untitled", "Untitled 2", etc., in italic until you save them.
 - **Yellow dot** on a tab means unsaved changes.
-- **Click a tab** to switch. When tabs overflow, a "+N more files" pill collapses them into a dropdown list.
+- **Click a tab** to switch, or press ⌘⇧] / ⌘⇧[ for the next / previous tab (it wraps around). When tabs overflow, a "+N more files" pill collapses them into a dropdown list.
 - **⌘N** makes a new Untitled tab (requires the Editor window to be frontmost).
 
 ## Saving and closing
@@ -40,13 +40,15 @@ The window can collapse. Close the last tab, or click the chevron-down button in
 
 **Save on quit:** If any Editor tabs have unsaved changes and you quit Hades or relaunch after an update, a sheet asks "Quit without saving?" with buttons "Cancel" and "Quit Without Saving".
 
-**Close the active tab:** ⌘W or ⌘⇧W. If the tab has unsaved changes, a macOS alert asks to save, discard, or cancel.
+**Close a tab:** click the × on its pill, or press ⌘W or ⌘⇧W for the active tab. If the tab has unsaved changes, a macOS alert asks to save, discard, or cancel.
 
 If a file changes on disk while you edit, a notice reads "changed on disk · ⌘S overwrites". ⌘S replaces the file with your edits. Tabs with no unsaved changes silently reload when the file changes on disk.
 
 **Closing the last tab** collapses the Editor window (your tabs and edits are kept).
 
-Read-only tabs (transcripts) cannot be edited or saved.
+Read-only tabs (transcripts) cannot be edited or saved; ⌘S on one shows "read-only · not saved" under the file.
+
+If a save cannot write the file (a folder that is gone, no permission), a line under the file reads "not saved: <reason>" and the yellow dot stays. It clears on your next edit or a good save.
 
 ## Editing, formatting, and keys
 
