@@ -60,4 +60,4 @@ Use ⌘C to copy, or enable "Copy on selection" in Settings > General to auto-co
 
 If Hades sent a line to the assistant when you meant the shell, a row appears: "⚚ read as a question   ⇥ run as command". Press ⇥ on the empty prompt, or click the chip, to run it in the shell instead. If a shell command exits with "command not found", the row reads "✦ command not found   ⇥ ask the assistant instead"; ⇥ or a click sends that line to the assistant.
 
-See also: [[The-input-row]], [[Settings]], [[Your-data-and-privacy]]
+See also: [The input row](The-input-row), [Settings](Settings), [Your data and privacy](Your-data-and-privacy)

@@ -89,9 +89,9 @@ The chip also shows `· #N` when your branch has an open pull request.
 
 **Dirty chip.** Shows `± N` (the number of changed files). It appears only when N is above 0. Not clickable.
 
-**Model chip.** Shows the model and, once there is a thread, a bar and percentage for how full its context is. Left-click opens the assistant menu: Model…, context, Hand off, Resume. Right-click always opens the menu. See [[The assistant|The-assistant]] for details. Past 85% context the label gains " → /handoff", and left-click starts a handoff directly instead of opening the menu.
+**Model chip.** Shows the model and, once there is a thread, a bar and percentage for how full its context is. Left-click opens the assistant menu: Model…, context, Hand off, Resume. Right-click always opens the menu. See [The assistant](The-assistant) for details. Past 85% context the label gains " → /handoff", and left-click starts a handoff directly instead of opening the menu.
 
-**Permission chip.** Appears after the model chip (hidden if Minos is on, Chat only is active, or the provider has no tools). Click to open its menu. ⇧⇥ cycles the permission mode without opening the menu. See [[Permissions and approvals|Permissions-and-approvals]] for details.
+**Permission chip.** Appears after the model chip (hidden if Minos is on, Chat only is active, or the provider has no tools). Click to open its menu. ⇧⇥ cycles the permission mode without opening the menu. See [Permissions and approvals](Permissions-and-approvals) for details.
 
 **Agents chip.** Click to open the agents popup. When an agent is running, press ⌫ on its row to stop it.
 
@@ -103,4 +103,4 @@ Type `/name` at the prompt to run a bound shell command. Any extra text is appen
 
 See also
 
-[[Command blocks|Command-blocks]], [[Keyboard shortcuts|Keyboard-shortcuts]], [[The assistant|The-assistant]]
+[Command blocks](Command-blocks), [Keyboard shortcuts](Keyboard-shortcuts), [The assistant](The-assistant)

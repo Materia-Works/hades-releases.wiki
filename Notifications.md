@@ -43,4 +43,4 @@ Click a notification banner to activate the pane that raised it.
 
 If Hades notifications are not appearing, check System Settings > Notifications and make sure notifications are allowed for Hades. Hades asks for permission on first launch; if you denied it then, you can grant it in System Settings.
 
-See also: [[Settings]], [[Your-data-and-privacy]]
+See also: [Settings](Settings), [Your data and privacy](Your-data-and-privacy)

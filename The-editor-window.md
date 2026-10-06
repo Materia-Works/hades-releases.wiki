@@ -16,7 +16,7 @@ The window can collapse. Close the last tab, or click the chevron-down button in
 
 - **From assistant cards:**
   - Diff cards have an "open" pill.
-  - [[Minos delivered|Minos-mode]] cards: ⌘-click a file row to open it.
+  - [Minos delivered](Minos-mode) cards: ⌘-click a file row to open it.
 
 - **From transcripts:**
   - A resumed thread's "open transcript" pill and an agent line's "open in editor" pill open the transcript as a read-only tab.
@@ -114,4 +114,4 @@ Transcripts opened from transcript pills and agent lines show a "READ-ONLY" pill
 
 A thin overlay scrollbar appears while you scroll (wheel, thumb drag, or keyboard moves) and hides 1 second after the last scroll. The thumb can be dragged in source view and in the Markdown, JSON and transcript previews.
 
-See also: [[Assistant|The-assistant]], [[Minos mode|Minos-mode]], [[Background-tasks|Background-tasks]]
+See also: [Assistant](The-assistant), [Minos mode](Minos-mode), [Background-tasks](Background-tasks)

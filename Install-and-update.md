@@ -35,4 +35,4 @@ Type `/update` at the prompt, or use the Hades menu and choose "Check for Update
 
 If the Editor has unsaved files, a sheet asks "Quit without saving?" with details about which files will be lost. Choose "Quit Without Saving" to proceed, or "Cancel" to save first.
 
-See also: [[Settings]], [[Troubleshooting]]
+See also: [Settings](Settings), [Troubleshooting](Troubleshooting)

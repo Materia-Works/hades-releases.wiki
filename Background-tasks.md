@@ -50,4 +50,4 @@ Footer in the menu: "⏎ pick · ↑↓ move · esc close".
 
 If a task finishes with a non-zero exit code, the line shows **"✦ it failed"** with a **"⇥ ask why"** chip beside it. With the assistant on, Tab or a click on the chip sends the exit code and output tail to the assistant.
 
-See also: [[Minos mode|Minos-mode]], [[Assistant|The-assistant]], [[Settings|Settings]]
+See also: [Minos mode](Minos-mode), [Assistant](The-assistant), [Settings](Settings)

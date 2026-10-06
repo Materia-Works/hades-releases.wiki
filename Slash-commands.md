@@ -28,10 +28,10 @@ These commands need the assistant enabled in Settings › Assistant. With the as
 | `/model [id]` | Set the model for this pane. Id like `sonnet-5`, or bare to pick. Refused for Apple FM. |
 | `/effort [level]` | Set the effort level for this pane. Level like `high`, or bare to pick. Local and Apple FM have no levels. |
 | `/resume [all\|n]` | Continue a saved thread. Bare to open the picker, `/resume all` to group by project, `/resume <n>` to resume row n (1-based). |
-| `/bg <cmd>` | Run a shell command in the background. See [[Background tasks|Background-tasks]]. |
+| `/bg <cmd>` | Run a shell command in the background. See [Background tasks](Background-tasks). |
 | `/bg cancel <n>` | Stop a background task. |
 | `/bg` | List running and finished background tasks. |
-| `/minos [on\|off\|<request>]` | Turn Minos mode on or off, or send a request to the planner. Needs Settings › Assistant › "Plan mode" › "Minos mode" switched on (otherwise `/minos` is refused), and Claude as the pane's provider. See [[Minos mode|Minos-mode]]. |
+| `/minos [on\|off\|<request>]` | Turn Minos mode on or off, or send a request to the planner. Needs Settings › Assistant › "Plan mode" › "Minos mode" switched on (otherwise `/minos` is refused), and Claude as the pane's provider. See [Minos mode](Minos-mode). |
 | `/plan` | Alias of `/minos`. |
 | `/new` | Save the current thread and start a fresh one on this pane. |
 | `/rename [title]` | Set a custom name for this thread, or show the current one. |
@@ -67,4 +67,4 @@ A slash line typed while a reply is running waits in the queue. It is processed 
 
 Type `/` in the prompt and start typing a command name to see suggestions. The palette shows hades commands, then the provider's commands, then your aliases. A palette alias row looks like `/name — command`. The palette only triggers on a bare `/word`, before any space.
 
-See also: [[The-assistant]], [[Permissions-and-approvals]], [[Threads-context-and-handoff]]
+See also: [The assistant](The-assistant), [Permissions and approvals](Permissions-and-approvals), [Threads context and handoff](Threads-context-and-handoff)

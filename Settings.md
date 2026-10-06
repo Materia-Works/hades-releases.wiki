@@ -105,7 +105,7 @@ Choose an autocomplete provider:
 - `/rename` — name this thread
 - `/update` — check for app updates
 
-See [[Slash-commands]] for the full list and descriptions.
+See [Slash commands](Slash-commands) for the full list and descriptions.
 
 ## Notifications tab
 
@@ -119,4 +119,4 @@ Turning "Notifications" off stops all notifications. Turning off only "Terminal 
 
 If macOS denies notification permission, the row shows "Off in System Settings — hades can't post notifications until allowed there." with an "Open System Settings" link.
 
-See also: [[Notifications]], [[Your-data-and-privacy]]
+See also: [Notifications](Notifications), [Your data and privacy](Your-data-and-privacy)

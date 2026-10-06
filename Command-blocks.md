@@ -67,4 +67,4 @@ When you run a program that uses the full screen (like vim, less, or a TUI), had
 
 See also
 
-[[The input row|The-input-row]], [[Panes and tabs|Panes-and-tabs]], [[Keyboard shortcuts|Keyboard-shortcuts]]
+[The input row](The-input-row), [Panes and tabs](Panes-and-tabs), [Keyboard shortcuts](Keyboard-shortcuts)

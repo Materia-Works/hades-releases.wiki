@@ -68,7 +68,7 @@ After each milestone closes, a delivery card summarizes what was done:
   - The acceptance test results (passed, failed, or not run).
   - Findings from the review (decisions Minos had to make, changes outside the file list, work left outstanding).
 - **"try it" chip:** Click it to fill the input row with the recorded command (the last slice's acceptance command). It never runs anything.
-- **⌘-click files:** Opens the file in the [[Editor|The-editor-window]]. A plain click does nothing.
+- **⌘-click files:** Opens the file in the [Editor](The-editor-window). A plain click does nothing.
 
 Earlier milestones' delivery cards stay on screen and remain readable.
 
@@ -123,4 +123,4 @@ Hades does not touch your git branch, HEAD or index. It does write a `.hades` fo
 
 The planner must be Claude. If your Assistant provider is set to Local, Codex, or Apple FM, you'll see "Minos mode needs Claude as the planner for now; this pane's provider is <Provider>". Change the Assistant provider to Claude Code, or keep one pane on Claude and use `/minos` there.
 
-See also: [[Assistant|The-assistant]], [[Settings|Settings]], [[Background-tasks|Background-tasks]]
+See also: [Assistant](The-assistant), [Settings](Settings), [Background-tasks](Background-tasks)

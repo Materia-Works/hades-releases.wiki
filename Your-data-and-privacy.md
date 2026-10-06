@@ -101,4 +101,4 @@ With "Enable Hades sight" on, the last finished command is pasted into every que
 
 To stop all of this, turn "Enable Hades sight" off in Settings. Turning "Enable assistant" off stops the assistant's access to your terminal output altogether.
 
-See also: [[Settings]], [[Notifications]]
+See also: [Settings](Settings), [Notifications](Notifications)

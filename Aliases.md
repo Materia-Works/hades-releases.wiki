@@ -51,4 +51,4 @@ If you try, the message is "/<name> is a builtin command — cannot alias a buil
 
 In Settings > Commands, under "Command aliases", click "Reveal" to show the file in Finder.
 
-See also: [[Settings|Settings]], [[Background-tasks|Background-tasks]], [[Assistant|The-assistant]]
+See also: [Settings](Settings), [Background-tasks](Background-tasks), [Assistant](The-assistant)

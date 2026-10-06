@@ -73,7 +73,7 @@ For Claude Code only, Settings has "Claude account (config directory)". It is a 
 
 ## Permissions and approvals
 
-See [[Permissions-and-approvals]] for full details.
+See [Permissions and approvals](Permissions-and-approvals) for full details.
 
 ## Asking a question
 
@@ -191,4 +191,4 @@ If you click "Ask about this" on a command block, that block's command, exit cod
 
 Tool reads are scoped to the current tab. Reading another pane needs an explicit pane id, and the tool row shows it.
 
-See also: [[Threads-context-and-handoff]], [[Permissions-and-approvals]], [[Slash-commands]]
+See also: [Threads context and handoff](Threads-context-and-handoff), [Permissions and approvals](Permissions-and-approvals), [Slash commands](Slash-commands)

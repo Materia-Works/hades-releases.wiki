@@ -95,4 +95,4 @@ The Capabilities default is Full when the setting is absent.
 
 The permission mode default is Ask first when absent or unrecognized.
 
-See also: [[The-assistant]], [[Threads-context-and-handoff]], [[Slash-commands]]
+See also: [The assistant](The-assistant), [Threads context and handoff](Threads-context-and-handoff), [Slash commands](Slash-commands)

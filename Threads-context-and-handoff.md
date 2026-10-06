@@ -130,4 +130,4 @@ The thread record holds the id, provider, session ids, model, effort, permission
 
 A backup is kept once as `threads.json.bak-refile` if a repair moves threads.
 
-See also: [[The-assistant]], [[Permissions-and-approvals]], [[Slash-commands]]
+See also: [The assistant](The-assistant), [Permissions and approvals](Permissions-and-approvals), [Slash commands](Slash-commands)

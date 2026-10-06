@@ -66,4 +66,4 @@ hades keeps your tab and pane layout, plus your editor file tabs, in a workspace
 
 See also
 
-[[The input row|The-input-row]], [[Keyboard shortcuts|Keyboard-shortcuts]], [[Find, select and paste|Find-select-and-paste]]
+[The input row](The-input-row), [Keyboard shortcuts](Keyboard-shortcuts), [Find, select and paste](Find-select-and-paste)

@@ -97,7 +97,7 @@ A quick reference for every keyboard shortcut in hades.
 
 ## Editor window
 
-The Editor has additional shortcuts for editing files. See [[The editor window|The-editor-window]] for the complete list.
+The Editor has additional shortcuts for editing files. See [The editor window](The-editor-window) for the complete list.
 
 | Keys | Action |
 |---|---|
@@ -113,4 +113,4 @@ While a command is running or a full-screen program owns the pane, your keys go 
 
 See also
 
-[[The input row|The-input-row]], [[Panes and tabs|Panes-and-tabs]], [[Command blocks|Command-blocks]]
+[The input row](The-input-row), [Panes and tabs](Panes-and-tabs), [Command blocks](Command-blocks)

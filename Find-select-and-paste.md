@@ -83,8 +83,8 @@ URLs and file paths are interactive.
 - When you move the mouse over a link with ⌘ held, it underlines and shows a pointing-hand cursor.
 - Links are also underlined at rest.
 
-**Right-click over a link:** See the "Right-click menu" section in [[Panes and tabs|Panes-and-tabs]].
+**Right-click over a link:** See the "Right-click menu" section in [Panes and tabs](Panes-and-tabs).
 
 See also
 
-[[The input row|The-input-row]], [[Panes and tabs|Panes-and-tabs]], [[Keyboard shortcuts|Keyboard-shortcuts]]
+[The input row](The-input-row), [Panes and tabs](Panes-and-tabs), [Keyboard shortcuts](Keyboard-shortcuts)
