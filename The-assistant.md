@@ -1,3 +1,5 @@
+![The assistant works in your terminal](images/feature-assistant.png)
+
 The assistant helps you chat, explain output and fix errors. It runs in each pane and can read the terminal when you ask it to.
 
 ## Choosing a provider

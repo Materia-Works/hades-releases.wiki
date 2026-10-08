@@ -1,3 +1,5 @@
+![Background tasks and agents](images/feature-background.png)
+
 Run shell commands in the background and let other work continue in the same pane.
 
 ## Starting a background task

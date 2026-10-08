@@ -1,3 +1,5 @@
+![You decide what the assistant may do](images/feature-approvals.png)
+
 The assistant operates under a permission mode that controls what it can do without asking. You can change modes live, approve specific actions for this session, and protect sensitive config from edits.
 
 ## Capabilities

@@ -1,4 +1,20 @@
+![Hades: a glass terminal for macOS](images/banner.png)
+
 Hades is a macOS terminal where you run shell commands or ask questions at the same prompt. It has an optional AI assistant built in, an editor window for files, and an on-device autocomplete model trained for shell commands.
+
+## What Hades does
+
+[![One prompt for commands and questions](images/feature-prompt.png)](The-input-row)
+
+[![Every command is a block](images/feature-blocks.png)](Command-blocks)
+
+[![The assistant works in your terminal](images/feature-assistant.png)](The-assistant)
+
+[![You decide what the assistant may do](images/feature-approvals.png)](Permissions-and-approvals)
+
+[![Background tasks and agents](images/feature-background.png)](Background-tasks)
+
+[![Panes, tabs and the editor window](images/feature-panes-editor.png)](Panes-and-tabs)
 
 ## Start here
 

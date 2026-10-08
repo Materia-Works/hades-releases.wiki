@@ -1,3 +1,5 @@
+![Panes, tabs and the editor window](images/feature-panes-editor.png)
+
 hades splits the terminal into tabs and panes (within each tab), so you can work in multiple shells at once.
 
 ## Tabs

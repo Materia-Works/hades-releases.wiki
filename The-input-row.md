@@ -1,3 +1,5 @@
+![One prompt for commands and questions](images/feature-prompt.png)
+
 The input row is where you type commands and questions. It reads `hades ❯` followed by your text, with a grey hint "Run a command or ask…" when empty.
 
 ## Typing and moving the cursor

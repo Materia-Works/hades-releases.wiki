@@ -1,3 +1,5 @@
+![Every command is a block](images/feature-blocks.png)
+
 Every command you run gets a header line showing the command you typed, its exit status, and controls to interact with the output.
 
 ## The header and exit badge

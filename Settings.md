@@ -21,6 +21,8 @@ All settings are saved immediately to `~/.hades/hades.json`.
 
 ## Appearance tab
 
+![The five built-in themes](images/themes.png)
+
 **Theme**. Choose a built-in colour scheme: Ember, Asphodel, Styx, Hellfire, or Persephone (default). Or create a **Custom** theme and edit its 20 colours one by one in the macOS Colors panel.
 
 **Font**. Select from JetBrains Mono (default), Fira Code, Source Code Pro, IBM Plex Mono, Hack, plus SF Mono, Menlo, Monaco, Courier New and PT Mono if installed on your Mac.

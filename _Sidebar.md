@@ -1,3 +1,5 @@
+<a href="Home"><img src="images/icon.png" width="80" alt="Hades"></a>
+
 **[Home](Home)**
 
 **Getting started**
