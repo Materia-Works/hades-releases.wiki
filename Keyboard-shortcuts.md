@@ -53,7 +53,7 @@ A quick reference for every keyboard shortcut in hades.
 | ⌥⌫ / ⌥⌦ | Delete the word before or after the caret |
 | ↑ / ↓ | Step through history (or move the caret in multi-line text) |
 | ⇧← / ⇧→ / ⇧Home / ⇧End | Extend the selection |
-| Esc | Stop an assistant reply, dismiss suggestions, drop selection, or clear attachments |
+| Esc | Stop an assistant reply, send a queued message the assistant is stuck on, dismiss suggestions, drop selection, or clear attachments |
 | 1, 2, 3, ←, →, ⏎, Esc | Answer a permission prompt or plan card (only while row is empty) |
 
 ## Chip shortcuts

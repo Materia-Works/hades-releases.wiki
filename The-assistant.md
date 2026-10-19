@@ -138,6 +138,8 @@ Queued lines carry their attachments.
 
 Esc stops a running reply. The recap shows "interrupted". While a permission card is up, esc answers "No" instead. On an empty prompt, esc also drops pending attachments after checking for an interrupt.
 
+If no reply is running but your message still sits as "queued" and nothing happens, the assistant is stuck waiting for something that will not come. Press esc: hades stops waiting and sends your queued message right away. The assistant keeps its conversation and any background agents keep running.
+
 esc does not stop background agents.
 
 ## Background agents
